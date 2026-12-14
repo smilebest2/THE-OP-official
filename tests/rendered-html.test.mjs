@@ -19,6 +19,9 @@ test("keeps the existing homepage and adds the making-journal navigation", async
   const html = await response.text();
   assert.match(html, /<title>THE O\.P \| Official Site<\/title>/);
   assert.match(html, /href="\/diary\/"[^>]*><span>05<\/span>制作日記/);
+  for (const slug of ["hanseiki", "mandala", "both"]) {
+    assert.ok(html.includes(`src="/${slug}.mp4"`));
+  }
   assert.match(html, /id="music"/);
   assert.match(html, /id="game"/);
   assert.match(html, /href="\/okama-versions\/"/);
@@ -30,7 +33,7 @@ test("renders all five comparison tracks and the approved common lyrics", async 
   const response = await render("/okama-versions");
   assert.equal(response.status, 200);
   const html = await response.text();
-  assert.match(html, /<title>オカマは両方 — 同じ歌詞、5つの顔。 \| THE O\.P<\/title>/);
+  assert.match(html, /<title>BOTH — 同じ歌詞、5つの顔。 \| THE O\.P<\/title>/);
   assert.equal((html.match(/<audio/g) ?? []).length, 5);
   assert.equal((html.match(/class="versionGenre"/g) ?? []).length, 5);
   assert.match(html, /\/okama-versions\/audio\/version-01\.mp3/);

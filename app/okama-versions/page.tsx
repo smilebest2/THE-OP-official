@@ -4,7 +4,7 @@ import AudioPlaybackGuard from "../AudioPlaybackGuard";
 import content from "@/content/okama-versions/content.json";
 
 export const metadata: Metadata = {
-  title: "オカマは両方 — 同じ歌詞、5つの顔。 | THE O.P",
+  title: "BOTH — 同じ歌詞、5つの顔。 | THE O.P",
   description: "同じ歌詞から生まれた5つのアレンジを聴き比べる、THE O.Pの特設ページ。",
 };
 
@@ -32,7 +32,7 @@ export default function OkamaVersionsPage() {
       <section className="versionHero" aria-labelledby="version-title">
         <div className="versionHeroIndex" aria-hidden="true"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span></div>
         <p className="eyebrow">ONE LYRIC / FIVE ARRANGEMENTS</p>
-        <h1 id="version-title">オカマは両方</h1>
+        <h1 id="version-title">BOTH</h1>
         <p className="versionHeroSub">同じ歌詞、<br />5つの顔。</p>
         <div className="versionIntro">
           {content.intro.map((line) => <p key={line}>{line}</p>)}
@@ -57,7 +57,7 @@ export default function OkamaVersionsPage() {
                 {track.available ? (
                   // The complete common lyrics are provided immediately below the players.
                   // eslint-disable-next-line jsx-a11y/media-has-caption
-                  <audio controls preload="metadata" aria-label={`オカマは両方 ${track.name}`}>
+                  <audio controls preload="metadata" aria-label={`BOTH ${track.name}`}>
                     <source src={`/okama-versions/audio/${track.fileName}`} type="audio/mpeg" />
                     お使いのブラウザは音声再生に対応していません。
                   </audio>
@@ -77,7 +77,7 @@ export default function OkamaVersionsPage() {
         <details className="versionLyricsDisclosure">
           <summary>歌詞を見る</summary>
           <div className="versionLyricsText">
-            <h3>オカマは両方</h3>
+            <h3>BOTH</h3>
             {content.lyrics.map((section, sectionIndex) => (
               <section key={`${section.heading}-${sectionIndex}`}>
                 <h4>{section.heading}</h4>

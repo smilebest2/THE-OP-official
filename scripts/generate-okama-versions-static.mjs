@@ -25,7 +25,7 @@ const tracksHtml = content.tracks.map((track) => `<article class="versionTrack">
   <div class="versionTrackMain">
     <div class="versionTrackMeta"><span>ARRANGEMENT ${escapeHtml(track.number)}</span><span>${escapeHtml(track.duration)}</span></div>
     <h3>${escapeHtml(track.name)}</h3><p class="versionGenre">${escapeHtml(track.genre)}</p>
-    ${track.available ? `<audio controls preload="metadata" aria-label="オカマは両方 ${escapeHtml(track.name)}"><source src="audio/${escapeHtml(track.fileName)}" type="audio/mpeg">お使いのブラウザは音声再生に対応していません。</audio>` : '<p class="versionUnavailable">音源未登録</p>'}
+    ${track.available ? `<audio controls preload="metadata" aria-label="BOTH ${escapeHtml(track.name)}"><source src="audio/${escapeHtml(track.fileName)}" type="audio/mpeg">お使いのブラウザは音声再生に対応していません。</audio>` : '<p class="versionUnavailable">音源未登録</p>'}
   </div>
 </article>`).join("");
 
@@ -45,7 +45,7 @@ const html = `<!doctype html>
   <header class="siteHeader versionHeader"><a class="miniMark" href="../index.html" aria-label="THE O.P ホーム">THE O.P</a><nav aria-label="メインナビゲーション">${navItems.map(([number, label, href]) => `<a href="${href}"><span>${number}</span>${label}</a>`).join("")}</nav></header>
   <section class="versionHero" aria-labelledby="version-title">
     <div class="versionHeroIndex" aria-hidden="true"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span></div>
-    <p class="eyebrow">ONE LYRIC / FIVE ARRANGEMENTS</p><h1 id="version-title">オカマは両方</h1><p class="versionHeroSub">同じ歌詞、<br>5つの顔。</p>
+    <p class="eyebrow">ONE LYRIC / FIVE ARRANGEMENTS</p><h1 id="version-title">BOTH</h1><p class="versionHeroSub">同じ歌詞、<br>5つの顔。</p>
     <div class="versionIntro">${content.intro.map((line) => `<p>${escapeHtml(line)}</p>`).join("")}</div>
   </section>
   <section class="versionCompare section" aria-labelledby="compare-title">
@@ -56,7 +56,7 @@ const html = `<!doctype html>
   <section class="versionLyrics section darkSection" aria-labelledby="lyrics-title">
     <div class="sectionIndex light"><span>＋</span><p>COMMON LYRICS / ALL VERSIONS</p></div>
     <div class="versionLyricsHeading"><p class="eyebrow">ONE LYRIC</p><h2 id="lyrics-title">共通歌詞</h2></div>
-    <details class="versionLyricsDisclosure"><summary>歌詞を見る</summary><div class="versionLyricsText"><h3>オカマは両方</h3>${lyricsHtml}</div></details>
+    <details class="versionLyricsDisclosure"><summary>歌詞を見る</summary><div class="versionLyricsText"><h3>BOTH</h3>${lyricsHtml}</div></details>
   </section>
   <footer><img src="../the-op-logo.png" alt="THE O.P"><div><p>THE O.P / OFFICIAL SITE</p><p>© 2026 THE O.P</p></div></footer>
 </main>

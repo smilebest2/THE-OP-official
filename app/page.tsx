@@ -123,6 +123,39 @@ export default function Home() {
           </video>
           <p><span>THE O.P</span><span>未決紛争 — MUSIC VIDEO / 03:23</span></p>
         </div>
+        <div className="specialFilmHeading mvHeading" id="hanseiki-film">
+          <div><p className="eyebrow">MUSIC VIDEO / 2026</p><h3>半世紀物語</h3></div>
+          <p>白い路地を抜けて、海へ。<br />半世紀生きても、結局わかんね。</p>
+        </div>
+        <div className="videoFrame mvFrame">
+          <video controls playsInline preload="none" poster="/hanseiki.jpg" aria-label="半世紀物語のMV">
+            <source src="/hanseiki.mp4" type="video/mp4" />
+            お使いのブラウザは動画再生に対応していません。
+          </video>
+          <p><span>THE O.P</span><span>半世紀物語 — MUSIC VIDEO / 02:56</span></p>
+        </div>
+        <div className="specialFilmHeading mvHeading" id="mandala-film">
+          <div><p className="eyebrow">MUSIC VIDEO / 2026</p><h3>曼荼羅の足音</h3></div>
+          <p>ひとすじの墨が、星の群れになる。<br />ぐるり、ぐるり、またはじめから。</p>
+        </div>
+        <div className="videoFrame mvFrame">
+          <video controls playsInline preload="none" poster="/mandala.jpg" aria-label="曼荼羅の足音のMV">
+            <source src="/mandala.mp4" type="video/mp4" />
+            お使いのブラウザは動画再生に対応していません。
+          </video>
+          <p><span>THE O.P</span><span>曼荼羅の足音 — MUSIC VIDEO / 18:30</span></p>
+        </div>
+        <div className="specialFilmHeading mvHeading" id="both-film">
+          <div><p className="eyebrow">MUSIC VIDEO / 2026</p><h3>BOTH</h3></div>
+          <p>ミラーボールの下で踊る、三つの影。<br />どっちも、両方。</p>
+        </div>
+        <div className="videoFrame mvFrame">
+          <video controls playsInline preload="none" poster="/both.jpg" aria-label="BOTHのMV">
+            <source src="/both.mp4" type="video/mp4" />
+            お使いのブラウザは動画再生に対応していません。
+          </video>
+          <p><span>THE O.P</span><span>BOTH — MUSIC VIDEO / 03:52</span></p>
+        </div>
       </section>
 
       <section className="music section" id="music" aria-labelledby="music-title">
@@ -466,7 +499,7 @@ export default function Home() {
         <div className="versionTeaserBody">
           <div className="versionTeaserCopy">
             <p className="eyebrow">LISTEN &amp; COMPARE</p>
-            <h2 id="version-teaser-title">オカマは両方</h2>
+            <h2 id="version-teaser-title">BOTH</h2>
             <p>同じ歌詞、5つの顔。<br />アレンジが変われば、曲はどこまで変わるのか。</p>
             <a className="versionCta" href="/okama-versions/">5バージョンを聴き比べる <span aria-hidden="true">↗</span></a>
           </div>

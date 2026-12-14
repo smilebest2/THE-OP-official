@@ -263,3 +263,8 @@ a:focus-visible, video:focus-visible, audio:focus-visible { outline:3px solid cu
   html { scroll-behavior:auto; }
   *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; }
 }
+
+.specialFilmHeading.mvHeading h3 { font-size:clamp(2rem,6vw,6rem); line-height:1.15; letter-spacing:-.04em; }
+.mvFrame { margin-top:2rem; }
+.mvFrame video { aspect-ratio:16/9; }
+.mvFrame > p { line-height:1.5; gap:1rem; text-align:right; }
